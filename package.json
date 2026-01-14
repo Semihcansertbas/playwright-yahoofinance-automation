@@ -1,0 +1,27 @@
+{
+  "name": "playwright-yahoofinance-automation",
+  "version": "1.0.0",
+  "description": "This repository contains a **production-style test automation framework** built with **Playwright (JavaScript)** for validating **financial market data applications**.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Semihcansertbas/playwright-yahoofinance-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Semihcansertbas/playwright-yahoofinance-automation/issues"
+  },
+  "homepage": "https://github.com/Semihcansertbas/playwright-yahoofinance-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}
